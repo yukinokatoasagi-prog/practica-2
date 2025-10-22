@@ -1,0 +1,196 @@
+nav {
+    background-color: #1e1e2f;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding-top: 70px;
+
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+li a {
+    color: white;
+    text-decoration: none;
+}
+
+li a:hover {
+    color: #00d4ff;
+}
+
+.btn-publicar {
+    background-color: #00d4ff;
+    color: #1e1e2f;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-publicar:hover {
+    background-color: #00b5d9;
+    color: white;
+}
+
+.activo {
+    color: #00d4ff;
+    font-weight: bold;
+}
+
+
+.busqueda {
+    text-align: center;
+    padding: 60px 20px 30px;
+    background-color: #f8f8f8;
+}
+
+.busqueda h1 {
+    margin-bottom: 10px;
+    font-size: 2em;
+}
+
+.busqueda p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.filtros select,
+.filtros button {
+    padding: 10px;
+    font-size: 1em;
+}
+
+.filtros button {
+    background-color: #00d4ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.filtros button:hover {
+    background-color: #00b5d9;
+}
+
+
+.apartados {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.apartado {
+    background-color: white;
+    padding: 20px;
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.apartado h3 {
+    margin-top: 0;
+}
+
+.apartado p {
+    color: #555;
+}
+
+.apartado button {
+    background-color: #00d4ff;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.apartado button:hover {
+    background-color: #00b5d9;
+}
+
+
+.paginacion {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px;
+}
+
+.pagina {
+    background-color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #333;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.pagina:hover {
+    background-color: #00d4ff;
+    color: white;
+}
+
+.pagina.activa {
+    background-color: #00d4ff;
+    color: white;
+}
+
+.btn-aplicar {
+    display: inline-block;
+    
+    background-color: #00d4ff;
+    
+    color: white;
+    
+    padding: 8px 14px;
+    
+    border-radius: 5px;
+    
+    font-weight: bold;
+    
+    text-decoration: none;
+    
+    cursor: pointer;
+    
+    transition: background 0.3s ease;
+    margin-top: 10px;
+    
+}
+
+.btn-aplicar:hover {
+    background-color: #00b5d9;
+    
+}
